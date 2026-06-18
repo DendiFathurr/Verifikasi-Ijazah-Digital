@@ -1,0 +1,275 @@
+@import "tailwindcss";
+
+/* ===== Custom Theme via Tailwind v4 ===== */
+@theme {
+  /* ---------- Color Tokens ---------- */
+  --color-on-surface-variant: #45464d;
+  --color-primary-container: #6366f1;
+  --color-outline: #76777d;
+  --color-error: #ba1a1a;
+  --color-tertiary-container: #410004;
+  --color-tertiary: #6366f1;
+  --color-on-primary-fixed: #1e1b4b;
+  --color-on-tertiary-container: #ef4444;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-fixed: #e0e7ff;
+  --color-surface-bright: #f8f9ff;
+  --color-on-surface: #0b1c30;
+  --color-on-secondary-fixed: #064e3b;
+  --color-on-secondary: #ffffff;
+  --color-on-primary-container: #4338ca;
+  --color-background: #f8f9ff;
+  --color-surface-variant: #eef2ff;
+  --color-error-container: #ffdad6;
+  --color-inverse-surface: #213145;
+  --color-primary: #6366f1;
+  --color-on-error: #ffffff;
+  --color-on-primary: #ffffff;
+  --color-inverse-primary: #c7d2fe;
+  --color-on-secondary-container: #065f46;
+  --color-secondary-fixed-dim: #6ee7b7;
+  --color-surface-tint: #6366f1;
+  --color-on-secondary-fixed-variant: #064e3b;
+  --color-tertiary-fixed-dim: #a5b4fc;
+  --color-outline-variant: #e2e8f0;
+  --color-surface-container: #ffffff;
+  --color-secondary: #059669;
+  --color-on-background: #0b1c30;
+  --color-surface-container-low: #f8fafc;
+  --color-primary-fixed-dim: #a5b4fc;
+  --color-surface-container-high: #f1f5f9;
+  --color-surface: #ffffff;
+  --color-secondary-container: #d1fae5;
+  --color-surface-container-highest: #f8f9ff;
+  --color-secondary-fixed: #a7f3d0;
+  --color-surface-dim: #f1f5f9;
+  --color-inverse-on-surface: #f8fafc;
+  --color-primary-fixed: #e0e7ff;
+  --color-on-primary-fixed-variant: #4338ca;
+  --color-surface-container-lowest: #ffffff;
+  --color-on-error-container: #93000a;
+  --color-on-tertiary-fixed: #1e1b4b;
+  --color-on-tertiary-fixed-variant: #1e1b4b;
+
+  /* ---------- Spacing Tokens ---------- */
+  --spacing-margin-desktop: 40px;
+  --spacing-margin-mobile: 16px;
+  --spacing-gutter: 24px;
+  --spacing-unit: 4px;
+  --spacing-container-max-width: 1280px;
+
+  /* ---------- Border Radius ---------- */
+  --radius: 0.75rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+
+  /* ---------- Font Family ---------- */
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+/* ===== Base Styles ===== */
+body {
+  font-family: var(--font-sans);
+  color: var(--color-on-surface);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  /* Gradasi Animasi Ijazah Premium */
+  background: linear-gradient(-45deg, #e0e7ff 0%, #eef2ff 25%, #d1fae5 50%, #fae8ff 75%, #e0f2fe 100%);
+  background-size: 400% 400%;
+  animation: gradient-shift 12s ease infinite;
+}
+
+/* ===== Animated Gradient Background ===== */
+@keyframes gradient-shift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+@keyframes float-slow {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  33% { transform: translateY(-12px) rotate(2deg); }
+  66% { transform: translateY(6px) rotate(-1deg); }
+}
+
+@keyframes float-slow-reverse {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  33% { transform: translateY(8px) rotate(-2deg); }
+  66% { transform: translateY(-10px) rotate(1.5deg); }
+}
+
+.bg-animated-gradient {
+  position: relative;
+  overflow: hidden;
+}
+
+.bg-animated-gradient::before,
+.bg-animated-gradient::after {
+  content: "";
+  position: fixed;
+  pointer-events: none;
+  z-index: 0;
+  border-radius: 50%;
+  opacity: 0.04;
+}
+
+.bg-animated-gradient::before {
+  width: 600px;
+  height: 600px;
+  top: -80px;
+  right: -120px;
+  background: radial-gradient(circle, #6366f1 0%, transparent 70%);
+  animation: float-slow 20s ease-in-out infinite;
+}
+
+.bg-animated-gradient::after {
+  width: 500px;
+  height: 500px;
+  bottom: -100px;
+  left: -80px;
+  background: radial-gradient(circle, #059669 0%, transparent 70%);
+  animation: float-slow-reverse 18s ease-in-out infinite;
+}
+
+/* Floating decorative certificate icons */
+.bg-decor-shield {
+  position: fixed;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.04;
+  font-size: 160px;
+  color: #6366f1;
+  animation: float-slow 22s ease-in-out infinite;
+  top: 30%;
+  right: 8%;
+}
+
+.bg-decor-certificate {
+  position: fixed;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.03;
+  font-size: 200px;
+  color: #059669;
+  animation: float-slow-reverse 25s ease-in-out infinite;
+  bottom: 15%;
+  left: 15%;
+}
+
+/* ===== Material Symbols ===== */
+.material-symbols-outlined {
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+}
+
+/* ===== Custom Animations ===== */
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 2s linear infinite;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.3s ease-out forwards;
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-slide-up {
+  animation: slide-up 0.4s ease-out forwards;
+}
+
+/* ===== Utility Classes ===== */
+.etheric-shadow {
+  box-shadow:
+    0 4px 20px -4px rgba(99, 102, 241, 0.08),
+    0 2px 8px -2px rgba(0, 0, 0, 0.04);
+}
+
+.purple-gradient {
+  background: linear-gradient(135deg, #6366f1 0%, #818cf8 100%);
+}
+
+.purple-gradient:hover {
+  background: linear-gradient(135deg, #4f46e5 0%, #6366f1 100%);
+}
+
+.drag-over {
+  border-color: #6366f1 !important;
+  background-color: #f5f3ff !important;
+  border-width: 2px !important;
+}
+
+/* ===== Typography Utilities ===== */
+.text-headline-xl {
+  font-size: 32px;
+  line-height: 40px;
+  letter-spacing: -0.02em;
+  font-weight: 700;
+}
+
+.text-headline-lg {
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: -0.01em;
+  font-weight: 600;
+}
+
+.text-headline-lg-mobile {
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 600;
+}
+
+.text-body-md {
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+}
+
+.text-body-sm {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 400;
+}
+
+.text-label-bold {
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+}
+
+.text-code-mono {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  line-height: 20px;
+  font-weight: 400;
+}

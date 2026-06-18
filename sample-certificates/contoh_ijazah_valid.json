@@ -1,0 +1,21 @@
+{
+  "document_type": "Ijazah Digital",
+  "metadata": {
+    "serial_number": "VC-2023-8891-AB",
+    "issued_date": "2023-10-12",
+    "blockchain_network": "VeriChain Testnet",
+    "smart_contract_address": "0x8F3Cf75225E0396011409dB60662d515a4D21b"
+  },
+  "recipient": {
+    "name": "Andi Wijaya",
+    "nim": "1202023001",
+    "major": "Teknik Informatika",
+    "degree": "Sarjana Komputer (S.Kom.)"
+  },
+  "issuer": {
+    "institution_name": "Universitas Indonesia",
+    "authorized_signer": "Dekan Fakultas Ilmu Komputer",
+    "signature_hash": "0x4a92bc5c6d7e8f01a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5"
+  },
+  "status": "VALID"
+}

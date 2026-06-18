@@ -1,0 +1,21 @@
+{
+  "document_type": "Ijazah Digital",
+  "metadata": {
+    "serial_number": "VC-2023-9999-XX",
+    "issued_date": "2023-10-12",
+    "blockchain_network": "VeriChain Testnet",
+    "smart_contract_address": "0x8F3Cf75225E0396011409dB60662d515a4D21b"
+  },
+  "recipient": {
+    "name": "Budi Susanto (Manipulated)",
+    "nim": "1202023999",
+    "major": "Teknik Informatika",
+    "degree": "Sarjana Komputer (S.Kom.)"
+  },
+  "issuer": {
+    "institution_name": "Universitas Palsu Indonesia",
+    "authorized_signer": "Dekan Palsu",
+    "signature_hash": "0x0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "status": "INVALID"
+}
